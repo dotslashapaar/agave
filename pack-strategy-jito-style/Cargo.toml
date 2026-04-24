@@ -1,0 +1,29 @@
+[package]
+name = "agave-pack-strategy-jito-style"
+description = "Jito-style tip-per-CU auction reference strategy for agave-pack-strategy"
+version = { workspace = true }
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+agave-unstable-api = []
+
+[dependencies]
+agave-feature-set = { workspace = true }
+agave-pack-strategy = { workspace = true }
+agave-pack-strategy-reference-common = { workspace = true }
+agave-scheduler-bindings = { workspace = true }
+log = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+smallvec = { workspace = true }
+solana-pubkey = { workspace = true }
+
+[lints]
+workspace = true

@@ -81,6 +81,22 @@ dependencies = [
 ]
 
 [[package]]
+name = "agave-external-scheduler"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-pack-strategy",
+ "agave-pack-strategy-loader",
+ "agave-scheduler-bindings",
+ "agave-scheduling-utils",
+ "clap 2.33.3",
+ "env_logger",
+ "json5",
+ "log",
+ "smallvec",
+ "thiserror 2.0.18",
+]
+
+[[package]]
 name = "agave-feature-set"
 version = "4.1.0-alpha.0"
 dependencies = [
@@ -193,6 +209,97 @@ dependencies = [
  "num-traits",
  "rand 0.9.4",
  "test-case",
+]
+
+[[package]]
+name = "agave-pack-strategy"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-scheduler-bindings",
+ "agave-scheduling-utils",
+ "agave-transaction-view",
+ "smallvec",
+ "solana-compute-budget-instruction",
+ "solana-hash 4.3.0",
+ "solana-pubkey 4.2.0",
+ "solana-signature",
+ "solana-transaction-error",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "agave-pack-strategy-antisnipe"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-pack-strategy",
+ "agave-pack-strategy-reference-common",
+ "log",
+ "serde",
+ "serde_json",
+ "smallvec",
+ "solana-pubkey 4.2.0",
+]
+
+[[package]]
+name = "agave-pack-strategy-jito-style"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-feature-set",
+ "agave-pack-strategy",
+ "agave-pack-strategy-reference-common",
+ "agave-scheduler-bindings",
+ "log",
+ "serde",
+ "serde_json",
+ "smallvec",
+ "solana-pubkey 4.2.0",
+]
+
+[[package]]
+name = "agave-pack-strategy-loader"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-pack-strategy",
+ "agave-scheduler-bindings",
+ "agave-scheduling-utils",
+ "json5",
+ "libloading",
+ "log",
+ "serde",
+ "serde_json",
+ "smallvec",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "agave-pack-strategy-rakurai-style"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-feature-set",
+ "agave-pack-strategy",
+ "agave-pack-strategy-reference-common",
+ "agave-scheduler-bindings",
+ "agave-scheduling-utils",
+ "log",
+ "serde",
+ "serde_json",
+ "smallvec",
+ "solana-pubkey 4.2.0",
+]
+
+[[package]]
+name = "agave-pack-strategy-reference-common"
+version = "4.1.0-alpha.0"
+dependencies = [
+ "agave-feature-set",
+ "agave-pack-strategy",
+ "agave-scheduler-bindings",
+ "agave-scheduling-utils",
+ "agave-transaction-view",
+ "log",
+ "solana-compute-budget-instruction",
+ "solana-pubkey 4.2.0",
+ "solana-transaction-error",
 ]
 
 [[package]]

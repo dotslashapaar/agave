@@ -1,0 +1,27 @@
+[package]
+name = "agave-pack-strategy-antisnipe"
+description = "Anti-snipe/anti-sandwich filter reference strategy for agave-pack-strategy"
+version = { workspace = true }
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+agave-unstable-api = []
+
+[dependencies]
+agave-pack-strategy = { workspace = true }
+agave-pack-strategy-reference-common = { workspace = true }
+log = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+smallvec = { workspace = true }
+solana-pubkey = { workspace = true }
+
+[lints]
+workspace = true

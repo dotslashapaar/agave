@@ -1,0 +1,28 @@
+[package]
+name = "agave-pack-strategy-loader"
+description = "Dylib loader and composite strategy for agave-pack-strategy"
+version = { workspace = true }
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[features]
+default = ["agave-unstable-api"]
+agave-unstable-api = []
+
+[dependencies]
+agave-pack-strategy = { workspace = true }
+agave-scheduler-bindings = { workspace = true }
+agave-scheduling-utils = { workspace = true }
+json5 = { workspace = true }
+libloading = { workspace = true }
+log = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+smallvec = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

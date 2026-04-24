@@ -1,0 +1,26 @@
+[package]
+name = "agave-pack-strategy-reference-common"
+description = "Shared helpers used across Agave reference pack strategies"
+version = { workspace = true }
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[features]
+agave-unstable-api = []
+
+[dependencies]
+agave-feature-set = { workspace = true }
+agave-pack-strategy = { workspace = true }
+agave-scheduler-bindings = { workspace = true }
+agave-scheduling-utils = { workspace = true }
+agave-transaction-view = { workspace = true }
+log = { workspace = true }
+solana-compute-budget-instruction = { workspace = true }
+solana-pubkey = { workspace = true }
+solana-transaction-error = { workspace = true }
+
+[lints]
+workspace = true

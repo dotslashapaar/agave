@@ -1,0 +1,36 @@
+[package]
+name = "agave-external-scheduler"
+description = "External scheduler-bindings runner hosting pluggable pack strategies"
+version = { workspace = true }
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[features]
+default = ["agave-unstable-api"]
+agave-unstable-api = []
+
+[lib]
+name = "agave_external_scheduler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "agave-external-scheduler"
+path = "src/main.rs"
+
+[dependencies]
+agave-pack-strategy = { workspace = true }
+agave-pack-strategy-loader = { workspace = true }
+agave-scheduler-bindings = { workspace = true }
+agave-scheduling-utils = { workspace = true }
+clap = { workspace = true }
+env_logger = { workspace = true }
+json5 = { workspace = true }
+log = { workspace = true }
+smallvec = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true
